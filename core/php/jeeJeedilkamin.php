@@ -154,7 +154,8 @@ function createAllCommands($eqLogic, $infos)
 
     // Bloc 7 : Mesures
     createCmd($eqLogic, 'thermocouple',         'Température fumées', $order++, 'info', 'numeric', '', 0, 0, '°C',  1);
-    createCmd($eqLogic, 'air_pressure',         'Pression air',       $order++, 'info', 'numeric', '', 0, 0, 'Pa',  1);
+    // air_pressure — toujours à -37 Pa, non exploitable
+    // createCmd($eqLogic, 'air_pressure',         'Pression air',       $order++, 'info', 'numeric', '', 0, 0, 'Pa',  1);
     createCmd($eqLogic, 'pellet_autonomy_time', 'Autonomie pellets',  $order++, 'info', 'numeric', '', 0, 0, 'min', 1);
 
     // Bloc 8 : Infos secondaires
