@@ -147,6 +147,9 @@ _PHASE_MAP = {
     # stove_state 1 = Eteint / Refroidissement
     (1, 0, 0): 'Eteint',
     (1, 3, 0): 'Refroidissement',
+    (1, 3, 1): 'Refroidissement : Extracteur vitesse réduite',
+    (1, 3, 2): 'Refroidissement : Attente température basse',
+    (1, 4, 0): 'Refroidissement final',
     # stove_state 2 = Extinction
     (2, 0, 0): 'Extinction',
     # stove_state 3 = Arrêt
