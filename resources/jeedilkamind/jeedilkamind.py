@@ -152,12 +152,28 @@ _PHASE_MAP = {
     (1, 4, 0): 'Refroidissement final',
     # stove_state 2 = Extinction
     (2, 0, 0): 'Extinction',
+    (2, 3, 0): 'Extinction : Refroidissement',
+    (2, 3, 1): 'Extinction : Extracteur vitesse réduite',
+    (2, 3, 2): 'Extinction : Attente température basse',
     # stove_state 3 = Arrêt
     (3, 0, 0): 'Arrêt',
     # stove_state 4 = Refroidissement final
     (4, 0, 0): 'Refroidissement final',
     # stove_state 5 = Alarme
     (5, 0, 0): 'Alarme',
+    (5, 1, 0): 'Alarme : Entrée d\'air insuffisante',
+    (5, 2, 0): 'Alarme : RPM ventilateur fumées',
+    (5, 3, 0): 'Alarme : Pas de flamme',
+    (5, 4, 0): 'Alarme : Échec allumage',
+    (5, 5, 0): 'Alarme : Capteur débit d\'air',
+    (5, 6, 0): 'Alarme : Thermocouple',
+    (5, 7, 0): 'Alarme : Température fumées',
+    (5, 8, 0): 'Alarme : Température poêle',
+    (5, 9, 0): 'Alarme : Moto-réducteur',
+    (5, 10, 0): 'Alarme : Carte électronique',
+    (5, 11, 0): 'Alarme : Pression cheminée',
+    (5, 20, 0): 'Alarme : Triac moto-réducteur',
+    (5, 21, 0): 'Alarme : Coupure de courant',
     # stove_state 6 = En fonctionnement
     (6, 1, 1): 'Allumage : Nettoyage',
     (6, 1, 2): 'Allumage : Préchauffage',
@@ -170,8 +186,12 @@ _PHASE_MAP = {
     (6, 2, 2): 'Allumé',
     (6, 2, 3): 'Allumé : Modulation',
     (6, 3, 0): 'Nettoyage en cours',
+    (6, 3, 1): 'Nettoyage : Standard',
+    (6, 3, 2): 'Nettoyage : Réduit',
     # stove_state 7 = Nettoyage final
     (7, 0, 0): 'Nettoyage final',
+    (7, 1, 0): 'Nettoyage final : Extracteur actif',
+    (7, 2, 0): 'Nettoyage final : Terminé',
 }
 
 def refresh(info: dict):
