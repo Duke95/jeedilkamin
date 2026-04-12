@@ -41,7 +41,6 @@ function getInfoCmdMapping() {
         'is_cleaning_in_progress' => ['Nettoyage en cours',      'info', 'binary',  '',    0],
         // --- Bloc 6 : Mesures ---
         'thermocouple'            => ['Température fumées',      'info', 'numeric', '°C',  1],
-        'air_pressure'            => ['Pression air',            'info', 'numeric', 'Pa',  1],
         'pellet_autonomy_time'    => ['Autonomie pellets',       'info', 'numeric', 'min', 1],
         // --- Bloc 7 : Infos secondaires ---
         'is_crono_active'         => ['Chrono actif',            'info', 'binary',  '',    0],
@@ -154,8 +153,6 @@ function createAllCommands($eqLogic, $infos)
 
     // Bloc 7 : Mesures
     createCmd($eqLogic, 'thermocouple',         'Température fumées', $order++, 'info', 'numeric', '', 0, 0, '°C',  1);
-    // air_pressure — toujours à -37 Pa, non exploitable
-    // createCmd($eqLogic, 'air_pressure',         'Pression air',       $order++, 'info', 'numeric', '', 0, 0, 'Pa',  1);
     createCmd($eqLogic, 'pellet_autonomy_time', 'Autonomie pellets',  $order++, 'info', 'numeric', '', 0, 0, 'min', 1);
 
     // Bloc 8 : Infos secondaires

@@ -13,7 +13,7 @@
 - Chargement des équipements connus au démarrage du démon (`load_known_devices`)
 - Modal "Historique des alarmes" : toutes les alarmes groupées par année avec codes traduits en français
 - Modal "Compteurs" : heures de fonctionnement par niveau P1→P5 (total et depuis dernier entretien) avec barre de progression
-- Nouvelles commandes info : température fumées, température carte, pression air, entretien requis, nettoyage en cours, dernier rafraîchissement
+- Nouvelles commandes info : température fumées, température carte, entretien requis, nettoyage en cours, dernier rafraîchissement
 - Commandes action liées à leur info d'état (Power ON/OFF → Etat, Auto ON/OFF → Mode AUTO, Relax ON/OFF → Mode Relax)
 - Bornes des sliders fans déduites automatiquement du JSON (`fan_X_max_level + 1`, `fan_X_engine_type`)
 - Bornes de la puissance utilisateur déduites dynamiquement du nombre de niveaux P dans le JSON

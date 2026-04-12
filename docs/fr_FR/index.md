@@ -52,7 +52,6 @@ Depuis la page du plugin, cliquez sur **Ajouter** pour créer un nouvel équipem
 | Consigne | Température cible |
 | Température fumées | Température des fumées (thermocouple) |
 | Température carte | Température de la carte électronique |
-| Pression air | Pression des fumées en Pascal |
 | Mode AUTO | Mode automatique actif |
 | Mode Relax | Mode relax actif |
 | Autonomie pellets | Temps restant avant épuisement des pellets |
