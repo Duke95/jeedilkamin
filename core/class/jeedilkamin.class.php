@@ -206,8 +206,8 @@ class jeedilkamin extends eqLogic {
     $cmd .= ' --loglevel ' . log::convertLogLevel(log::getLogLevel(__CLASS__));
     $cmd .= ' --socketport ' . config::byKey('socketport', __CLASS__, '51981'); // port par défaut à modifier
     $cmd .= ' --callback ' . network::getNetworkAccess('internal', 'proto:127.0.0.1:port:comp') . '/plugins/jeedilkamin/core/php/jeeJeedilkamin.php'; // chemin de la callback url à modifier (voir ci-dessous)
-    $cmd .= ' --email "' . trim(str_replace('"', '\"', config::byKey('email', __CLASS__))) . '"'; // on rajoute les paramètres utiles à votre démon, ici user
-    $cmd .= ' --password "' . trim(str_replace('"', '\"', config::byKey('password', __CLASS__))) . '"'; // et password
+    $cmd .= ' --email=' . escapeshellarg(trim(config::byKey('email', __CLASS__))); // on rajoute les paramètres utiles à votre démon, ici user
+    $cmd .= ' --password=' . escapeshellarg(trim(config::byKey('password', __CLASS__))); // et password
     $cmd .= ' --refreshinterval 300'; // intervalle de rafraîchissement autonome en secondes
     $cmd .= ' --apikey ' . jeedom::getApiKey(__CLASS__); // l'apikey pour authentifier les échanges suivants
     $cmd .= ' --pid ' . jeedom::getTmpFolder(__CLASS__) . '/deamon.pid'; // et on précise le chemin vers le pid file (ne pas modifier)
