@@ -74,7 +74,7 @@ async def _device_info_async(macaddress):
         # device_info peut être sync ou async selon la version de la lib
         if inspect.isawaitable(result):
             result = await result
-        return json.dumps(result).replace('\\', '')
+        return json.dumps(result)
     except Exception as e:
         logging.error("[device_info] error: %s", e)
     return None
